@@ -73,5 +73,13 @@ cd ui
 cd web
 npm run dev
 ```
-
 ---
+
+## 5) Model Setup
+
+Due to GitHub file size limits, the trained models are **not included in this repository**.
+
+Please download the models from the following link:
+
+**Google Drive**
+https://drive.google.com/drive/folders/1Ek-jftIt4tLcIXLZNSMoFM77rN0Qr-Mo?usp=sharing
