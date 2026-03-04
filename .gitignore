@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# env
+.env
+
+# models
+models/
+
+# data
+data/
+
+# venv
+.venv/
+venv/
+
+# logs
+*.log
+
+# mac
+.DS_Store
+
+# vscode
+.vscode/

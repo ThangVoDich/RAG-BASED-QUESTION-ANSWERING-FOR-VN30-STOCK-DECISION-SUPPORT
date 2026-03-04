@@ -1,0 +1,436 @@
+:root {
+  --bg: #0b1220;
+  --panel: rgba(255,255,255,0.06);
+  --panel2: rgba(255,255,255,0.09);
+  --text: rgba(255,255,255,0.92);
+  --muted: rgba(255,255,255,0.65);
+  --line: rgba(255,255,255,0.10);
+  --brand: #7c3aed;
+  --brand2: #22c55e;
+  --danger: #ef4444;
+  --shadow: 0 18px 50px rgba(0,0,0,0.35);
+  --radius: 16px;
+  --radius2: 20px;
+  --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--text);
+  background: radial-gradient(1200px 700px at 20% 10%, rgba(124,58,237,0.20), transparent 60%),
+              radial-gradient(900px 600px at 80% 30%, rgba(34,197,94,0.14), transparent 55%),
+              linear-gradient(180deg, #070b14, #0b1220);
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container {
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 14px;
+  padding: 14px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius2);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebarHeader {
+  padding: 16px 16px 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.brandRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logoDot {
+  width: 12px; height: 12px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--brand), var(--brand2));
+  box-shadow: 0 0 0 4px rgba(124,58,237,0.14);
+}
+.brandTitle {
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+.brandSub {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.sidebarBody {
+  padding: 14px 16px;
+  display: grid;
+  gap: 12px;
+}
+
+.fieldLabel {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.input, .select, .textarea {
+  width: 100%;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  color: var(--text);
+  border-radius: 12px;
+  padding: 10px 12px;
+  outline: none;
+}
+.textarea { min-height: 92px; resize: vertical; }
+.input:focus, .select:focus, .textarea:focus { border-color: rgba(124,58,237,0.5); }
+
+.row2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chip {
+  padding: 7px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.06);
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 12px;
+  user-select: none;
+}
+.chipActive {
+  background: rgba(124,58,237,0.22);
+  border-color: rgba(124,58,237,0.45);
+  color: var(--text);
+}
+
+.sidebarFooter {
+  margin-top: auto;
+  padding: 12px 16px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.06);
+  color: var(--text);
+  padding: 10px 12px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.btn:hover { background: rgba(255,255,255,0.09); }
+.btnPrimary {
+  background: linear-gradient(135deg, rgba(124,58,237,0.80), rgba(34,197,94,0.55));
+  border-color: rgba(255,255,255,0.20);
+}
+.btnDanger {
+  border-color: rgba(239,68,68,0.35);
+  background: rgba(239,68,68,0.12);
+}
+
+.main {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+.topbar {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.badge {
+  font-size: 12px;
+  color: var(--muted);
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.06);
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+.chat {
+  padding: 18px 16px;
+  overflow: auto;
+  display: grid;
+  gap: 12px;
+}
+
+.msgRow {
+  display: flex;
+  gap: 10px;
+}
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  flex: 0 0 auto;
+}
+.bubble {
+  max-width: 860px;
+  width: fit-content;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 18px;
+  padding: 12px 12px;
+  line-height: 1.5;
+}
+.bubbleUser {
+  background: rgba(124,58,237,0.16);
+  border-color: rgba(124,58,237,0.32);
+}
+.meta {
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.sourceCard {
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.05);
+  border-radius: 14px;
+  padding: 10px 10px;
+  max-width: 860px;
+}
+.sourceTitle {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.sourceSub {
+  color: var(--muted);
+  font-size: 12px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.composer {
+  padding: 14px 16px;
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: end;
+}
+
+.small {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* ===== Fix <select> dropdown (Windows/Chrome) ===== */
+select.select {
+  color-scheme: dark; /* gợi ý browser render dropdown theo dark theme */
+}
+
+select.select option {
+  background: #0b1220;   /* nền option */
+  color: rgba(255,255,255,0.92); /* chữ option */
+}
+
+/* (optional) nếu vẫn trắng: ép cả select chung */
+select, option {
+  background-color: #0b1220;
+  color: rgba(255,255,255,0.92);
+}
+/* ===== Sidebar: history list (gọn, đẹp, không có scroll ngang trắng) ===== */
+.historyList {
+  display: grid;
+  gap: 8px;
+  max-height: 210px;
+  overflow: auto;
+  padding-right: 4px;
+}
+
+.historyItem {
+  border-radius: 14px;
+  padding: 10px 10px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.05);
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+
+  /* IMPORTANT: tránh thanh trắng ngang */
+  min-width: 0;
+}
+
+.historyItemActive {
+  background: rgba(124,58,237,0.18);
+  border-color: rgba(124,58,237,0.32);
+}
+
+.historyLeft {
+  overflow: hidden;
+  min-width: 0;
+}
+
+.historyTitle {
+  font-weight: 800;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 220px; /* tránh tràn */
+}
+
+.historyTime {
+  margin-top: 4px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.65);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.iconBtn {
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.06);
+  color: rgba(255,255,255,0.85);
+  border-radius: 12px;
+  padding: 8px 10px;
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+.iconBtn:hover { background: rgba(255,255,255,0.10); }
+
+/* ===== Hide horizontal scroll bar (fix thanh trắng ngang) ===== */
+.sidebarBody, .historyList {
+  overflow-x: hidden;
+}
+.historyList::-webkit-scrollbar {
+  height: 0px;
+}
+
+/* ===== Topbar controls (provider + mode compact) ===== */
+.topControls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.compactSelect {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.14);
+  color: rgba(255,255,255,0.92);
+  border-radius: 999px;
+  padding: 6px 10px;
+  outline: none;
+}
+
+.compactSelect option {
+  background: #0b1220;
+  color: rgba(255,255,255,0.92);
+}
+
+.segmented {
+  display: inline-flex;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.06);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.segBtn {
+  padding: 6px 10px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.70);
+  cursor: pointer;
+  user-select: none;
+  border-right: 1px solid rgba(255,255,255,0.12);
+}
+.segBtn:last-child { border-right: none; }
+.segBtn:hover { background: rgba(255,255,255,0.08); }
+
+.segActive {
+  background: rgba(124,58,237,0.22);
+  color: rgba(255,255,255,0.92);
+}
+/* ===== Working indicator (spinner) ===== */
+.workingRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255,255,255,0.75);
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  border: 2px solid rgba(255,255,255,0.20);
+  border-top-color: rgba(124,58,237,0.90);
+  animation: spin 0.9s linear infinite;
+  flex: 0 0 auto;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.workingText {
+  font-size: 13px;
+  line-height: 1.3;
+}
+/* ===== Global scrollbar (fix cột trắng bên phải trên Windows/Chrome) ===== */
+html, body {
+  background-color: #0b1220;
+  scrollbar-color: rgba(255,255,255,0.22) rgba(255,255,255,0.06); /* Firefox */
+  scrollbar-width: thin; /* Firefox */
+}
+
+/* Chrome/Edge */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.06);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.22);
+  border-radius: 999px;
+  border: 2px solid rgba(255,255,255,0.06);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255,255,255,0.30);
+}
+
+/* Nếu bạn muốn “ẩn hẳn” scrollbar trắng ngoài cùng (ít khuyên dùng):
+body { overflow: overlay; }  // Chrome cũ
+*/

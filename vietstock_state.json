@@ -1,0 +1,125 @@
+{
+  "cookies": [
+    {
+      "name": "Theme",
+      "value": "Light",
+      "domain": "finance.vietstock.vn",
+      "path": "/",
+      "expires": 1774373231,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gid",
+      "value": "GA1.2.1275448934.1772068625",
+      "domain": ".vietstock.vn",
+      "path": "/",
+      "expires": 1772155034,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__RequestVerificationToken",
+      "value": "hsnYkJdgS6gHObo7WqPEJaVakdotJDzMlwslbnoG9t3Kai6cFLMbchQND7AJBsZSqt7dDUnAm1PW5EkIBgBN3bGw942FhmXPPLSjM7Oa8_o1",
+      "domain": "finance.vietstock.vn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AnonymousNotification",
+      "value": "",
+      "domain": "finance.vietstock.vn",
+      "path": "/",
+      "expires": 1774373435,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CookieLogin",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiYmFvdGhhbmcwOTMyQGdtYWlsLmNvbSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2hhc2giOiJzay1qcGM1eXNwZ1doRU00MmVLVjlKaVFRIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiJiYW90aGFuZzA5MzJAZ21haWwuY29tIiwiZXhwIjoxNzc0NjYwNjMzLCJpc3MiOiIudmlldHN0b2NrLnZuIiwiYXVkIjoiLnZpZXRzdG9jay52biJ9.lDVD5hArEBioqFIHO06ghruI1cm0ZqJhTM0ftOYbazo",
+      "domain": ".vietstock.vn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "vst_usr_lg_token",
+      "value": "KSZfJZsetkmwTjWF6X3B7A==",
+      "domain": "finance.vietstock.vn",
+      "path": "/",
+      "expires": 1774660634,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ASP.NET_SessionId",
+      "value": "1rubwdamcc0myef5yybhu5o0",
+      "domain": "finance.vietstock.vn",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.2.1099529404.1758355796",
+      "domain": ".vietstock.vn",
+      "path": "/",
+      "expires": 1806628634,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_EXMM0DKVEX",
+      "value": "GS2.1.s1772068624$o58$g1$t1772068634$j50$l0$h0",
+      "domain": ".vietstock.vn",
+      "path": "/",
+      "expires": 1806628634,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gat_UA-1460625-2",
+      "value": "1",
+      "domain": ".vietstock.vn",
+      "path": "/",
+      "expires": 1772068684,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "isShowLogin",
+      "value": "true",
+      "domain": "finance.vietstock.vn",
+      "path": "/",
+      "expires": 1772558890,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "language",
+      "value": "vi-VN",
+      "domain": "finance.vietstock.vn",
+      "path": "/",
+      "expires": 1774375330,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
