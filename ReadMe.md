@@ -1,5 +1,21 @@
 # A RAG-Based Multi-Source Question Answering System for VN30 Stock Decision Support
+## Project Description
 
+This project implements a **Retrieval-Augmented Generation (RAG)-based multi-source question answering system** designed to support investment decision-making for **Vietnamese stock market investors**, particularly focusing on **VN30 stocks**.
+
+The system integrates multiple data sources, including **historical price data (OHLCV), financial news, and financial statements**, to provide more comprehensive and explainable responses to user queries related to stock performance and investment insights.
+
+Unlike traditional chatbots that rely solely on language models, this system combines **time-series forecasting models and information retrieval techniques** to generate data-driven answers. Price forecasting models such as **LSTM, PatchTST, TFT, Informer, N-BEATS, and other deep learning architectures** are used to analyze historical market trends and predict potential price movements.
+
+In addition, the system incorporates **Vietnamese financial news sentiment analysis using PhoBERT**, enabling the chatbot to capture market sentiment and incorporate qualitative information into the response generation process.
+
+By integrating these components, the chatbot can assist users in answering questions such as:
+
+- How has a VN30 stock performed recently?
+- What factors may influence its future price movement?
+- What is the overall sentiment of recent financial news about a company?
+
+Overall, the system aims to demonstrate how **multi-source financial data and modern AI techniques can be combined to build an intelligent decision-support assistant for the Vietnamese stock market**.
 ## 0) Prerequisites
 
 ### Windows
